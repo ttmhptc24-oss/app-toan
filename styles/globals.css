@@ -10,3 +10,33 @@ html, body, #__next {
   font-size: 1.4rem;
   line-height: 1.4;
 }
+
+/* Kid-friendly font and background */
+body {
+  font-family: 'Baloo 2', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  background: linear-gradient(135deg, #FFF7ED 0%, #FEF3C7 50%, #FEE2E2 100%);
+}
+
+.playful-shape {
+  position: absolute;
+  border-radius: 9999px;
+  filter: blur(30px);
+  opacity: 0.25;
+  pointer-events: none;
+}
+
+.playful-top {
+  width: 220px;
+  height: 220px;
+  background: #FFD6E0;
+  top: -40px;
+  left: -40px;
+}
+
+.playful-bottom {
+  width: 320px;
+  height: 320px;
+  background: #CFFAFE;
+  right: -80px;
+  bottom: -80px;
+}
